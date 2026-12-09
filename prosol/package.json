@@ -1,6 +1,6 @@
 {
   "name": "imogen-prosol",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Imogen skills for Prosol Django projects, installed into Claude Code, Codex and Cursor.",
   "bin": {
     "imogen-prosol": "bin/install.js"
